@@ -1,0 +1,3 @@
+Welcome to the lego-box wiki!
+All things Python Related will be stored here..
+Flask Code and the like..........
